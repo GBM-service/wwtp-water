@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ระบบผลวิเคราะห์คุณภาพน้ำ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+  <script src="config.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar no-print">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">💧</span>
+      <div>
+        <div class="app-name" id="appName">ระบบผลวิเคราะห์คุณภาพน้ำ</div>
+        <div class="org-name" id="orgName"></div>
+      </div>
+    </div>
+    <nav id="nav"></nav>
+    <div class="userbox" id="userbox"></div>
+  </header>
+  <main id="main"><p class="muted">กำลังโหลด…</p></main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
